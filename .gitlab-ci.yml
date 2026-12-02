@@ -474,7 +474,7 @@ build-frontend:
 .dockerize-template: &dockerize-template
   stage: build:docker
   image:
-    name: gcr.io/kaniko-project/executor:debug
+    name: ghcr.io/osscontainertools/kaniko:debug
     entrypoint: [""]
   script:
     # load the var.env variables from the export-environment job
